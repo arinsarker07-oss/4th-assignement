@@ -29,11 +29,11 @@
     </div>
       <div class="card  bg-base-100 card-xs shadow-sm p-10 mt-2">
     <h2 class="font-medium text-[14px] text-[#323B49] ">Interview</h2>
-    <p class="font-bold text-[#10B981]" id=" interview-count"><span>0</span></p>
+    <p class="font-bold text-[#10B981]" id="interview-count"><span>0</span></p>
     </div>
       <div class="card  bg-base-100 card-xs shadow-sm p-10 mt-2">
     <h2 class="font-medium text-[14px] text-[#323B49] ">Rejected</h2>
-    <p class="font-bold text-[#EF4444]" id="rejet-count"><span>0</span></p>
+    <p class="font-bold text-[#EF4444]" id="reject-count"><span>0</span></p>
     </div>
     </section>
 
@@ -47,13 +47,10 @@
       <p onclick="toggleStyle('interview')" class="btn btn-primary btn-soft w-22  "id="interview">Interview</p>
       <p onclick="toggleStyle('reject')" class="btn btn-primary btn-soft w-22  "id="reject">Rejected</p>
     </div>
- 
-      <!-- filter section -->
-      <section id="filter-section">
+      <section id="filter-section" class="hidden">
             
       </section>
 
-<!-- all card  -->
     <section class=" space-y-3 mt-5" id="all-cards" >
  <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
      <div class="flex justify-between items-start">
