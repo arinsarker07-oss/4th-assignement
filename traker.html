@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>4th-assignment</title>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-clifford: #da373d;
+      }
+      *{
+         font-family: "Geist", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="container mx-auto">
+    <h1 class="font-bold text-[32px] mt-10">Job Application Tracker</h1>
+    <section class="grid grid-cols-3 gap-4">
+      <div class="card  bg-base-100 card-xs shadow-sm p-4 mt-2">
+    <h2 class="font-medium text-[14px] text-[#323B49] ">Total</h2>
+    <p class="font-bold"><span>8</span></p>
+    </div>
+      <div class="card  bg-base-100 card-xs shadow-sm p-4 mt-2">
+    <h2 class="font-medium text-[14px] text-[#323B49] ">Interview</h2>
+    <p class="font-bold text-[#10B981]"><span>0</span></p>
+    </div>
+      <div class="card  bg-base-100 card-xs shadow-sm p-4 mt-2">
+    <h2 class="font-medium text-[14px] text-[#323B49] ">Rejected</h2>
+    <p class="font-bold text-[#EF4444]"><span>0</span></p>
+    </div>
+    </section>
+
+   <div class="flex justify-between mt-7 ">
+      <h1 class="font-semibold text-[20px] text-[#002C5C]">Available Jobs</h1>
+     <p class="font-medium text-[#64748B]"><span>0 jobs</span></p>
+   </div>
+    <div class="gap-2 mt-5">
+      <p class="btn btn-primary btn-soft w-22  ">All</p>
+      <p class="btn btn-primary btn-soft w-22  ">Interview</p>
+      <p class="btn btn-primary btn-soft w-22  ">Rejected</p>
+    </div>
+ 
+
+    <div class="card  bg-base-100 card-xs shadow-sm mt-2 p-[120px] items-center">
+     <img class="h-[100px] w-[100px]" src="jobs.png" alt="">
+    <p class="font-semibold text-[24px] text-[#002C5C]">No jobs available</p>
+    <p class="text-[#64748B]">Check back soon for new job opportunities</p>
+    </div>
+
+ 

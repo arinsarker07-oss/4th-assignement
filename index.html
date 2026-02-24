@@ -1,0 +1,287 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>4th-assignment</title>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-clifford: #da373d;
+      }
+      *{
+         font-family: "Geist", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="container mx-auto">
+    <h1 class="font-bold text-[32px] mt-10">Job Application </h1>
+    <section class="grid grid-cols-3 gap-4">
+      <div class="card  bg-base-100 card-xs shadow-sm p-4 mt-2">
+    <h2 class="font-medium text-[14px] text-[#323B49] ">Total</h2>
+    <p class="font-bold"><span>8</span></p>
+    </div>
+      <div class="card  bg-base-100 card-xs shadow-sm p-4 mt-2">
+    <h2 class="font-medium text-[14px] text-[#323B49] ">Interview</h2>
+    <p class="font-bold text-[#10B981]"><span>0</span></p>
+    </div>
+      <div class="card  bg-base-100 card-xs shadow-sm p-4 mt-2">
+    <h2 class="font-medium text-[14px] text-[#323B49] ">Rejected</h2>
+    <p class="font-bold text-[#EF4444]"><span>0</span></p>
+    </div>
+    </section>
+
+   <div class="flex justify-between mt-7 ">
+      <h1 class="font-semibold text-[20px] text-[#002C5C]">Available Jobs</h1>
+     <p class="font-medium text-[#64748B]"><span>8 jobs</span></p>
+   </div>
+    <div class="gap-2 mt-5">
+      <p class="btn btn-primary btn-soft w-22  ">All</p>
+      <p class="btn btn-primary btn-soft w-22  ">Interview</p>
+      <p class="btn btn-primary btn-soft w-22  ">Rejected</p>
+    </div>
+ 
+
+
+    <section class="all-car space-y-3 mt-5">
+      <!-- suru -->
+ <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
+     <div class="flex justify-between items-start">
+    <div>
+      <h2 class="text-[18px] font-semibold text-[#002C5C]">Mobile First Corp</h2>
+      <p class="text-gray-500">React Native Developer</p>
+      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+        <span>Remote</span> • <span>Full-time</span> • <span>$130,000 - $175,000</span>
+      </div>
+     </div>
+       <button class="btn btn-circle ">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+      <path stroke-linecap="round" stroke-linejoin="round" d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0" />
+      </svg>
+
+       </button>
+    </div>
+     <div class="mt-4">
+    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+     </div>
+  <p class="mt-4 text-gray-600 text-sm">
+    Build cross-mobile applications using React Native. Work on products used by millions of users worldwide.
+  </p>
+  <div class="card-actions mt-6 gap-3">
+    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+  </div>
+</div>
+<!-- ses -->
+      <!-- suru -->
+ <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
+     <div class="flex justify-between items-start">
+    <div>
+      <h2 class="text-[18px] font-semibold text-[#002C5C]">WebFlow Agency</h2>
+      <p class="text-gray-500">Web Designer & Developer</p>
+      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+        <span>Los Angeles, CA </span> • <span>Part-time</span> • <span> $80,000 - $120,000</span>
+      </div>
+     </div>
+       <button class="btn btn-circle ">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+      <path stroke-linecap="round" stroke-linejoin="round" d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0" />
+      </svg>
+
+       </button>
+    </div>
+     <div class="mt-4">
+    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+     </div>
+  <p class="mt-4 text-gray-600 text-sm">
+   Create stunning web experiences for high-profile clients. Must have portfolio and experience with modern web design trends.
+  </p>
+  <div class="card-actions mt-6 gap-3">
+    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+  </div>
+</div>
+<!-- ses -->
+      <!-- suru -->
+ <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
+     <div class="flex justify-between items-start">
+    <div>
+      <h2 class="text-[18px] font-semibold text-[#002C5C]">DataViz Solutions</h2>
+      <p class="text-gray-500">Data Visualization Specialist</p>
+      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+        <span>Boston, MA</span> • <span>Full-time</span> • <span>$125,000 - $165,000</span>
+      </div>
+     </div>
+       <button class="btn btn-circle ">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+      <path stroke-linecap="round" stroke-linejoin="round" d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0" />
+      </svg>
+
+       </button>
+    </div>
+     <div class="mt-4">
+    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+     </div>
+  <p class="mt-4 text-gray-600 text-sm">
+    Transform complex data into compelling visualizations. Required skills: D3.js, React, and strong analytical thinking.
+  </p>
+  <div class="card-actions mt-6 gap-3">
+    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+  </div>
+</div>
+<!-- ses -->
+      <!-- suru -->
+ <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
+     <div class="flex justify-between items-start">
+    <div>
+      <h2 class="text-[18px] font-semibold text-[#002C5C]">CloudFirst Inc</h2>
+      <p class="text-gray-500">Backend Developer</p>
+      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+        <span>Seattle, WA</span> • <span>Full-time</span> • <span> $140,000 - $190,000</span>
+      </div>
+     </div>
+       <button class="btn btn-circle ">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+      <path stroke-linecap="round" stroke-linejoin="round" d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0" />
+      </svg>
+
+       </button>
+    </div>
+     <div class="mt-4">
+    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+     </div>
+  <p class="mt-4 text-gray-600 text-sm">
+   Design and maintain scalable backend systems using Python and AWS. Work with modern DevOps practices and cloud infrastructure.
+  </p>
+  <div class="card-actions mt-6 gap-3">
+    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+  </div>
+</div>
+<!-- ses -->
+      <!-- suru -->
+ <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
+     <div class="flex justify-between items-start">
+    <div>
+      <h2 class="text-[18px] font-semibold text-[#002C5C]">Innovation Labs</h2>
+      <p class="text-gray-500">UI/UX Engineer</p>
+      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+        <span>Austin, TX</span> • <span> Full-time</span> • <span>$110,000 - $150,000</span>
+      </div>
+     </div>
+       <button class="btn btn-circle ">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+      <path stroke-linecap="round" stroke-linejoin="round" d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0" />
+      </svg>
+
+       </button>
+    </div>
+     <div class="mt-4">
+    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+     </div>
+  <p class="mt-4 text-gray-600 text-sm">
+   Create beautiful and functional user interfaces for our suite of products. Strong design skills and frontend development expertise required.
+  </p>
+  <div class="card-actions mt-6 gap-3">
+    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+  </div>
+</div>
+<!-- ses -->
+      <!-- suru -->
+ <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
+     <div class="flex justify-between items-start">
+    <div>
+      <h2 class="text-[18px] font-semibold text-[#002C5C]">MegaCorp Solutions</h2>
+      <p class="text-gray-500">JavaScript Developer</p>
+      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+        <span>New York, NY</span> • <span>Full-time</span> • <span>$130,000 - $170,00</span>
+      </div>
+     </div>
+       <button class="btn btn-circle ">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+      <path stroke-linecap="round" stroke-linejoin="round" d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0" />
+      </svg>
+
+       </button>
+    </div>
+     <div class="mt-4">
+    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+     </div>
+  <p class="mt-4 text-gray-600 text-sm">
+    Build enterprise applications with JavaScript and modern frameworks. We offer competitive compensation, ce, and professional development opportunities.
+  </p>
+  <div class="card-actions mt-6 gap-3">
+    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+  </div>
+</div>
+<!-- ses -->
+      <!-- suru -->
+ <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
+     <div class="flex justify-between items-start">
+    <div>
+      <h2 class="text-[18px] font-semibold text-[#002C5C]">StartupXYZ</h2>
+      <p class="text-gray-500">Full Stack Engineer</p>
+      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+        <span>Remote</span> • <span>Full-time</span> • <span>$120,000 - $160,000</span>
+      </div>
+     </div>
+       <button class="btn btn-circle ">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+      <path stroke-linecap="round" stroke-linejoin="round" d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0" />
+      </svg>
+
+       </button>
+    </div>
+     <div class="mt-4">
+    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+     </div>
+  <p class="mt-4 text-gray-600 text-sm">
+  Join our fast-growing startup and work on our core platform. Experience with Node.js and React required. Great benefits and equity package included.
+  </p>
+  <div class="card-actions mt-6 gap-3">
+    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+  </div>
+</div>
+<!-- ses -->
+      <!-- suru -->
+ <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
+     <div class="flex justify-between items-start">
+    <div>
+      <h2 class="text-[18px] font-semibold text-[#002C5C]">TechCorp Industries</h2>
+      <p class="text-gray-500">Senior Frontend Developer</p>
+      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+        <span>San Francisco, CA</span> • <span>Full-time</span> • <span> $130,000 - $175,000</span>
+      </div>
+     </div>
+       <button class="btn btn-circle ">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+      <path stroke-linecap="round" stroke-linejoin="round" d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0" />
+      </svg>
+
+       </button>
+    </div>
+     <div class="mt-4">
+    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+     </div>
+  <p class="mt-4 text-gray-600 text-sm">
+    We are looking for an experienced Frontend Developer to build scalable web applications using React and TypeScript. You will work with a talented team on cutting-edge projects.
+  </p>
+  <div class="card-actions mt-6 gap-3">
+    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+  </div>
+</div>
+<!-- ses -->
+    </section>
+  </body>
+</html>
