@@ -23,17 +23,17 @@
   <body class="container mx-auto">
     <h1 class="font-bold text-[32px] mt-10">Job Application </h1>
     <section class="grid grid-cols-3 gap-4">
-      <div class="card  bg-base-100 card-xs shadow-sm p-4 mt-2">
+      <div class="card  bg-base-100 card-xs shadow-sm p-10 mt-2">
     <h2 class="font-medium text-[14px] text-[#323B49] ">Total</h2>
-    <p class="font-bold"><span>8</span></p>
+    <p class="font-bold" id="total-count"><span>0</span></p>
     </div>
-      <div class="card  bg-base-100 card-xs shadow-sm p-4 mt-2">
+      <div class="card  bg-base-100 card-xs shadow-sm p-10 mt-2">
     <h2 class="font-medium text-[14px] text-[#323B49] ">Interview</h2>
-    <p class="font-bold text-[#10B981]"><span>0</span></p>
+    <p class="font-bold text-[#10B981]" id=" interview-count"><span>0</span></p>
     </div>
-      <div class="card  bg-base-100 card-xs shadow-sm p-4 mt-2">
+      <div class="card  bg-base-100 card-xs shadow-sm p-10 mt-2">
     <h2 class="font-medium text-[14px] text-[#323B49] ">Rejected</h2>
-    <p class="font-bold text-[#EF4444]"><span>0</span></p>
+    <p class="font-bold text-[#EF4444]" id="rejet-count"><span>0</span></p>
     </div>
     </section>
 
@@ -41,22 +41,26 @@
       <h1 class="font-semibold text-[20px] text-[#002C5C]">Available Jobs</h1>
      <p class="font-medium text-[#64748B]"><span>8 jobs</span></p>
    </div>
+   <main>
     <div class="gap-2 mt-5">
-      <p class="btn btn-primary btn-soft w-22  ">All</p>
-      <p class="btn btn-primary btn-soft w-22  ">Interview</p>
-      <p class="btn btn-primary btn-soft w-22  ">Rejected</p>
+      <p onclick="toggleStyle('all')" class="btn btn-primary  w-22  "id="all">All</p>
+      <p onclick="toggleStyle('interview')" class="btn btn-primary btn-soft w-22  "id="interview">Interview</p>
+      <p onclick="toggleStyle('reject')" class="btn btn-primary btn-soft w-22  "id="reject">Rejected</p>
     </div>
  
+      <!-- filter section -->
+      <section id="filter-section">
+            
+      </section>
 
-
-    <section class="all-car space-y-3 mt-5">
-      <!-- suru -->
+<!-- all card  -->
+    <section class=" space-y-3 mt-5" id="all-cards" >
  <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
      <div class="flex justify-between items-start">
     <div>
-      <h2 class="text-[18px] font-semibold text-[#002C5C]">Mobile First Corp</h2>
-      <p class="text-gray-500">React Native Developer</p>
-      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+      <h2 class="jobs text-[18px] font-semibold text-[#002C5C] ">Mobile First Corp</h2>
+      <p class="role text-gray-500 react">React Native Developer</p>
+      <div class="workflow flex gap-2 text-sm text-gray-400 mt-2 remote">
         <span>Remote</span> • <span>Full-time</span> • <span>$130,000 - $175,000</span>
       </div>
      </div>
@@ -68,24 +72,25 @@
        </button>
     </div>
      <div class="mt-4">
-    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+    <span class="aplication badge badge-soft badge-info py-3 px-4 rounded-md font-semibold not ">NOT APPLIED</span>
      </div>
-  <p class="mt-4 text-gray-600 text-sm">
+  <p class="description mt-4 text-gray-600 text-sm paragrap-1">
     Build cross-mobile applications using React Native. Work on products used by millions of users worldwide.
   </p>
   <div class="card-actions mt-6 gap-3">
-    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
-    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+    <button class="buton-interview btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="buton-reject btn btn-outline btn-error btn-sm px-6">REJECTED</button>
   </div>
 </div>
-<!-- ses -->
-      <!-- suru -->
+
+
+
  <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
      <div class="flex justify-between items-start">
     <div>
-      <h2 class="text-[18px] font-semibold text-[#002C5C]">WebFlow Agency</h2>
-      <p class="text-gray-500">Web Designer & Developer</p>
-      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+      <h2 class="jobs text-[18px] font-semibold text-[#002C5C]">WebFlow Agency</h2>
+      <p class="role text-gray-500">Web Designer & Developer</p>
+      <div class="workflow flex gap-2 text-sm text-gray-400 mt-2">
         <span>Los Angeles, CA </span> • <span>Part-time</span> • <span> $80,000 - $120,000</span>
       </div>
      </div>
@@ -97,24 +102,25 @@
        </button>
     </div>
      <div class="mt-4">
-    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+    <span class="aplication badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
      </div>
-  <p class="mt-4 text-gray-600 text-sm">
+  <p class="description mt-4 text-gray-600 text-sm">
    Create stunning web experiences for high-profile clients. Must have portfolio and experience with modern web design trends.
   </p>
   <div class="card-actions mt-6 gap-3">
-    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
-    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+    <button class="buton-interview btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="buton-reject btn btn-outline btn-error btn-sm px-6">REJECTED</button>
   </div>
 </div>
-<!-- ses -->
-      <!-- suru -->
+
+
+
  <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
      <div class="flex justify-between items-start">
     <div>
-      <h2 class="text-[18px] font-semibold text-[#002C5C]">DataViz Solutions</h2>
-      <p class="text-gray-500">Data Visualization Specialist</p>
-      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+      <h2 class="jobs text-[18px] font-semibold text-[#002C5C]">DataViz Solutions</h2>
+      <p class="role text-gray-500">Data Visualization Specialist</p>
+      <div class="workflow flex gap-2 text-sm text-gray-400 mt-2">
         <span>Boston, MA</span> • <span>Full-time</span> • <span>$125,000 - $165,000</span>
       </div>
      </div>
@@ -126,24 +132,25 @@
        </button>
     </div>
      <div class="mt-4">
-    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+    <span class="aplication badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
      </div>
-  <p class="mt-4 text-gray-600 text-sm">
+  <p class="description mt-4 text-gray-600 text-sm">
     Transform complex data into compelling visualizations. Required skills: D3.js, React, and strong analytical thinking.
   </p>
   <div class="card-actions mt-6 gap-3">
-    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
-    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+    <button class="buton-interview btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="buton-reject btn btn-outline btn-error btn-sm px-6">REJECTED</button>
   </div>
 </div>
-<!-- ses -->
-      <!-- suru -->
+
+
+
  <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
      <div class="flex justify-between items-start">
     <div>
-      <h2 class="text-[18px] font-semibold text-[#002C5C]">CloudFirst Inc</h2>
-      <p class="text-gray-500">Backend Developer</p>
-      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+      <h2 class="jobs text-[18px] font-semibold text-[#002C5C]">CloudFirst Inc</h2>
+      <p class="role text-gray-500">Backend Developer</p>
+      <div class="workflow flex gap-2 text-sm text-gray-400 mt-2">
         <span>Seattle, WA</span> • <span>Full-time</span> • <span> $140,000 - $190,000</span>
       </div>
      </div>
@@ -155,24 +162,25 @@
        </button>
     </div>
      <div class="mt-4">
-    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+    <span class="aplication badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
      </div>
-  <p class="mt-4 text-gray-600 text-sm">
+  <p class="description mt-4 text-gray-600 text-sm">
    Design and maintain scalable backend systems using Python and AWS. Work with modern DevOps practices and cloud infrastructure.
   </p>
   <div class="card-actions mt-6 gap-3">
-    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
-    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+    <button class="buton-interview btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="buton-reject btn btn-outline btn-error btn-sm px-6">REJECTED</button>
   </div>
 </div>
-<!-- ses -->
-      <!-- suru -->
+
+
+
  <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
      <div class="flex justify-between items-start">
     <div>
-      <h2 class="text-[18px] font-semibold text-[#002C5C]">Innovation Labs</h2>
-      <p class="text-gray-500">UI/UX Engineer</p>
-      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+      <h2 class="jobs text-[18px] font-semibold text-[#002C5C]">Innovation Labs</h2>
+      <p class="role text-gray-500">UI/UX Engineer</p>
+      <div class="workflow flex gap-2 text-sm text-gray-400 mt-2">
         <span>Austin, TX</span> • <span> Full-time</span> • <span>$110,000 - $150,000</span>
       </div>
      </div>
@@ -184,24 +192,25 @@
        </button>
     </div>
      <div class="mt-4">
-    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+    <span class="aplication badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
      </div>
-  <p class="mt-4 text-gray-600 text-sm">
+  <p class="description mt-4 text-gray-600 text-sm">
    Create beautiful and functional user interfaces for our suite of products. Strong design skills and frontend development expertise required.
   </p>
   <div class="card-actions mt-6 gap-3">
-    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
-    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+    <button class="buton-interview btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="buton-reject btn btn-outline btn-error btn-sm px-6">REJECTED</button>
   </div>
 </div>
-<!-- ses -->
-      <!-- suru -->
+
+
+
  <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
      <div class="flex justify-between items-start">
     <div>
-      <h2 class="text-[18px] font-semibold text-[#002C5C]">MegaCorp Solutions</h2>
-      <p class="text-gray-500">JavaScript Developer</p>
-      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+      <h2 class="jobs text-[18px] font-semibold text-[#002C5C]">MegaCorp Solutions</h2>
+      <p class="role text-gray-500">JavaScript Developer</p>
+      <div class="workflow flex gap-2 text-sm text-gray-400 mt-2">
         <span>New York, NY</span> • <span>Full-time</span> • <span>$130,000 - $170,00</span>
       </div>
      </div>
@@ -213,24 +222,25 @@
        </button>
     </div>
      <div class="mt-4">
-    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+    <span class="aplication badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
      </div>
-  <p class="mt-4 text-gray-600 text-sm">
+  <p class="description mt-4 text-gray-600 text-sm">
     Build enterprise applications with JavaScript and modern frameworks. We offer competitive compensation, ce, and professional development opportunities.
   </p>
   <div class="card-actions mt-6 gap-3">
-    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
-    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+    <button class="buton-interview btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="buton-reject btn btn-outline btn-error btn-sm px-6">REJECTED</button>
   </div>
 </div>
-<!-- ses -->
-      <!-- suru -->
+
+
+
  <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
      <div class="flex justify-between items-start">
     <div>
-      <h2 class="text-[18px] font-semibold text-[#002C5C]">StartupXYZ</h2>
-      <p class="text-gray-500">Full Stack Engineer</p>
-      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+      <h2 class="jobs text-[18px] font-semibold text-[#002C5C]">StartupXYZ</h2>
+      <p class="role text-gray-500">Full Stack Engineer</p>
+      <div class="workflow flex gap-2 text-sm text-gray-400 mt-2">
         <span>Remote</span> • <span>Full-time</span> • <span>$120,000 - $160,000</span>
       </div>
      </div>
@@ -242,24 +252,24 @@
        </button>
     </div>
      <div class="mt-4">
-    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+    <span class="aplication badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
      </div>
-  <p class="mt-4 text-gray-600 text-sm">
+  <p class="description mt-4 text-gray-600 text-sm">
   Join our fast-growing startup and work on our core platform. Experience with Node.js and React required. Great benefits and equity package included.
   </p>
   <div class="card-actions mt-6 gap-3">
-    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
-    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+    <button class="buton-interview btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="buton-reject btn btn-outline btn-error btn-sm px-6">REJECTED</button>
   </div>
 </div>
-<!-- ses -->
-      <!-- suru -->
+
+
  <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
      <div class="flex justify-between items-start">
     <div>
-      <h2 class="text-[18px] font-semibold text-[#002C5C]">TechCorp Industries</h2>
-      <p class="text-gray-500">Senior Frontend Developer</p>
-      <div class="flex gap-2 text-sm text-gray-400 mt-2">
+      <h2 class="jobs text-[18px] font-semibold text-[#002C5C]">TechCorp Industries</h2>
+      <p class="role text-gray-500">Senior Frontend Developer</p>
+      <div class="workflow flex gap-2 text-sm text-gray-400 mt-2">
         <span>San Francisco, CA</span> • <span>Full-time</span> • <span> $130,000 - $175,000</span>
       </div>
      </div>
@@ -271,17 +281,19 @@
        </button>
     </div>
      <div class="mt-4">
-    <span class="badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
+    <span class="aplication badge badge-soft badge-info py-3 px-4 rounded-md font-semibold">NOT APPLIED</span>
      </div>
-  <p class="mt-4 text-gray-600 text-sm">
+  <p class="description mt-4 text-gray-600 text-sm">
     We are looking for an experienced Frontend Developer to build scalable web applications using React and TypeScript. You will work with a talented team on cutting-edge projects.
   </p>
   <div class="card-actions mt-6 gap-3">
-    <button class="btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
-    <button class="btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+    <button class="buton-interview btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+    <button class="buton-reject btn btn-outline btn-error btn-sm px-6">REJECTED</button>
   </div>
 </div>
-<!-- ses -->
-    </section>
+   </section>
+   </main>
+   <script src="script/script.js"></script>
+   <script src="script/machine.js"></script>
   </body>
 </html>
