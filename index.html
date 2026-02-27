@@ -20,7 +20,7 @@
       }
     </style>
   </head>
-  <body class="container mx-auto">
+  <body class="container mx-auto px-3">
     <h1 class="font-bold text-[32px] mt-10">Job Application </h1>
     <section class="grid grid-cols-3 gap-4">
       <div class="card  bg-base-100 card-xs shadow-sm p-10 mt-2">
@@ -39,19 +39,19 @@
 
    <div class="flex justify-between mt-7 ">
       <h1 class="font-semibold text-[20px] text-[#002C5C]">Available Jobs</h1>
-     <p class="font-medium text-[#64748B]"><span>8 jobs</span></p>
+     <p class="font-medium text-[#64748B]" id="all-jobs"><span>8 jobs</span></p>
    </div>
    <main>
     <div class="gap-2 mt-5">
-      <p onclick="toggleStyle('all')" class="btn btn-primary  w-22  "id="all">All</p>
-      <p onclick="toggleStyle('interview')" class="btn btn-primary btn-soft w-22  "id="interview">Interview</p>
-      <p onclick="toggleStyle('reject')" class="btn btn-primary btn-soft w-22  "id="reject">Rejected</p>
+      <p onclick="toggleStyle('all')" class="btn btn-primary  w-22  "id="t-all">All</p>
+      <p onclick="toggleStyle('interview')" class="btn btn-primary btn-soft w-22  "id="t-interview">Interview</p>
+      <p onclick="toggleStyle('reject')" class="btn btn-primary btn-soft w-22  "id="t-reject">Rejected</p>
     </div>
       <section id="filter-section" class="hidden">
             
       </section>
 
-    <section class=" space-y-3 mt-5" id="all-cards" >
+    <section class=" space-y-3 mt-5 " id="all-cards" >
  <div class="card w-full bg-base-100 shadow-sm border border-gray-200 p-6">
      <div class="flex justify-between items-start">
     <div>
@@ -291,6 +291,6 @@
    </section>
    </main>
    <script src="script/script.js"></script>
-   <script src="script/machine.js"></script>
+   <!-- <script src="script/machine.js"></script> -->
   </body>
 </html>

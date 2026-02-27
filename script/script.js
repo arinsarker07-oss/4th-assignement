@@ -13,7 +13,7 @@ function calculatecount() {
     total.querySelector('span').innerText = allcards.children.length;
     interviewCount.querySelector('span').innerText = Interview.length;
     rejectCount.querySelector('span').innerText = Reject.length;
-    const availableJobsSpan = document.querySelector('.flex.justify-between.mt-7 p span');
+    const availableJobsSpan = document.getElementById('all-jobs');
 if (availableJobsSpan) {
     if (!allcards.classList.contains('hidden')) {
         availableJobsSpan.innerText = `${allcards.children.length} jobs`;
@@ -26,15 +26,16 @@ if (availableJobsSpan) {
 calculatecount();
 
 function toggleStyle(selectedId) {
-    const buttonIds = ['all', 'interview', 'reject'];
-    buttonIds.forEach(id => {
-        const btn = document.getElementById(id);
-        if (selectedId === id) {
-            btn.classList.remove('btn-soft'); 
-        } else {
-            btn.classList.add('btn-soft'); 
-        }
-    });
+ const validIds = ['all', 'interview', 'reject'];
+    for(let id of validIds){
+        console.log(id);
+        
+         const element = document.getElementById('t-' + id);
+          if (id===selectedId) {
+        element.classList.remove('btn-soft');
+    } else {
+        element.classList.add('btn-soft');
+    }} ;
 
     if (selectedId === 'interview') {
         allcards.classList.add('hidden');
@@ -81,7 +82,9 @@ maincontainer.addEventListener('click', function (event) {
         }
         
         parentnode.querySelector('.aplication').innerText = 'INTERVIEW';
-        parentnode.querySelector('.aplication').classList.replace('badge-info', 'badge-info'); // Styling milate
+        const applicationBadge = parentnode.querySelector('.aplication');
+        applicationBadge.classList.remove('badge-soft', 'badge-error');
+        applicationBadge.classList.add('badge-success');
         calculatecount();
     }
 
@@ -93,6 +96,9 @@ maincontainer.addEventListener('click', function (event) {
         }
         
         parentnode.querySelector('.aplication').innerText = 'REJECTED';
+        const applicationBadge = parentnode.querySelector('.aplication');
+        applicationBadge.classList.remove('badge-soft', 'badge-info'); 
+        applicationBadge.classList.add('badge-error');
         calculatecount();
     }
 });
@@ -123,9 +129,13 @@ function renderData(dataList, status) {
                     </div>
                 </div>
                 <div class="mt-4">
-                    <span class="aplication badge badge-soft ${status === 'INTERVIEW' ? 'badge-info' : 'badge-error'} py-3 px-4 rounded-md font-semibold">${item.aplication}</span>
+                    <span class="aplication badge badge-soft ${status === 'INTERVIEW' ? 'badge-success' : 'badge-error'} py-3 px-4 rounded-md font-semibold">${item.aplication}</span>
                 </div>
                 <p class="description mt-4 text-gray-600 text-sm">${item.description}</p>
+                 <div class="card-actions mt-6 gap-3">
+              <button class="buton-interview btn btn-outline btn-success btn-sm px-6">INTERVIEW</button>
+              <button class="buton-reject btn btn-outline btn-error btn-sm px-6">REJECTED</button>
+              </div>
             `;
             filtersection.appendChild(div);
         });
