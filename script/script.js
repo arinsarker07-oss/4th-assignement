@@ -10,13 +10,24 @@ let Interview = [];
 let Reject = [];
 
 function calculatecount() {
-    total.querySelector('span').innerText = allcards.children.length;
+     const actualCard= allcards.querySelectorAll(".card:not(.no-jobs-section)")
+    total.querySelector('span').innerText = actualCard.length;
     interviewCount.querySelector('span').innerText = Interview.length;
     rejectCount.querySelector('span').innerText = Reject.length;
     const availableJobsSpan = document.getElementById('all-jobs');
+    if (actualCard.length === 0) {
+        allcards.innerHTML = `
+            <div class="card bg-base-100 card-xs shadow-sm mt-2 p-[120px] items-center border border-gray-100 no-jobs-section">
+                <img class="h-[100px] w-[100px]" src="jobs.png" alt="">
+                <p class="font-semibold text-[24px] text-[#002C5C]">No jobs available</p>
+                <p class="text-[#64748B]">Check back soon for new job opportunities</p>
+            </div>
+        `;
+    } 
+
 if (availableJobsSpan) {
     if (!allcards.classList.contains('hidden')) {
-        availableJobsSpan.innerText = `${allcards.children.length} jobs`;
+        availableJobsSpan.innerText = `${actualCard.length} jobs`;
     } else if (!filtersection.classList.contains('hidden')) {
         const currentCount = filtersection.querySelector('img') ? 0 : filtersection.querySelectorAll('.card').length;
         availableJobsSpan.innerText = `${currentCount} of 8 jobs`;
